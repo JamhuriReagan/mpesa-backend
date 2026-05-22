@@ -1,0 +1,4 @@
+cd ~/Desktop/my-site/mpesa-backend
+echo "node_modules/
+.env
+.DS_Store" > .gitignore
